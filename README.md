@@ -2,7 +2,7 @@
 
 **Future-Context Planning with Latent World Models**
 
-[![FCP weights and action priors](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffc84a?logo=huggingface)](https://huggingface.co/stardust8979/FCP-weights) [![Evaluation datasets](https://img.shields.io/badge/Data-Evaluation-278060)](https://huggingface.co/datasets/stardust8979/FCP-evaluation-tasks)
+[![Paper](https://img.shields.io/badge/arXiv-2612.18243-b31b1b.svg)](https://arxiv.org/abs/2612.18243) [![FCP weights and action priors](https://img.shields.io/badge/Checkpoints-Hugging%20Face-ffc84a?logo=huggingface)](https://huggingface.co/stardust8979/FCP-weights) [![Evaluation datasets](https://img.shields.io/badge/Data-Evaluation-278060)](https://huggingface.co/datasets/stardust8979/FCP-evaluation-tasks)
 
 [Installation](#installation) · [Checkpoints](#checkpoints) · [Data](#data) · [Evaluation seeds](#evaluation-seeds) · [Training](#training) · [Evaluation](#evaluation)
 
