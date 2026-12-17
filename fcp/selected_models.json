@@ -1,0 +1,372 @@
+{
+  "model_repo": "stardust8979/FCP-weights",
+  "model_revision": "fb370f8f99e46183af641b6639f5dc85974ea067",
+  "task_repo": "stardust8979/FCP-evaluation-tasks",
+  "task_revision": "00ccb6c343e053aac5c079bb96e9ee396e8aef9b",
+  "environments": {
+    "pusht": {
+      "architecture": {
+        "latent_dim": 192,
+        "history_frames": 1,
+        "views": 1,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "PushT",
+        "optimizer": "cem",
+        "candidates": 300,
+        "elites": 30,
+        "search_iterations": 30,
+        "final_segment": 5,
+        "full_action_budget": 300,
+        "segmented_horizons": [
+          25,
+          50,
+          75,
+          100,
+          125,
+          150
+        ],
+        "evaluation_seeds": [
+          22,
+          32,
+          42
+        ],
+        "full_evaluation_seed": 42,
+        "generated_epochs": 300,
+        "segment": 10,
+        "terminal_goal_steps": 30
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "df4e1f5736e56c2dfe183a9a2356b4bd79cc36cc33575d61d358ee6f49cd85db"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "b66a9d0e0521210590618628a98be0c2c5ed231131d46ae23f2d531f67c9ac3f"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "25edd31d63dca7f6f9595d295535b6197071be172af34ae6a1780e7dcb8df43e",
+        "fgss_true.safetensors": "b3858c1c6a1ec35b836674de45850b1d276deade9c7a6b5d64005663ce33b1e1",
+        "fgss_generated.safetensors": "7e7e4446ae9a42e279447963ff22ae4ef03414e8888af9f500b6d5c22f5b8be9"
+      }
+    },
+    "cube": {
+      "architecture": {
+        "latent_dim": 192,
+        "history_frames": 1,
+        "views": 1,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "Cube",
+        "optimizer": "cem",
+        "candidates": 300,
+        "elites": 30,
+        "search_iterations": 30,
+        "final_segment": 10,
+        "segmented_horizons": [
+          25,
+          50,
+          75,
+          100,
+          125,
+          150
+        ],
+        "evaluation_seeds": [
+          22,
+          32,
+          42
+        ],
+        "segment": 10,
+        "terminal_goal_steps": 30
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "c84111ce8e48c78188e97fb0292aabc0c75a5e24432e0e92e1cfc10e3ca70a3c"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "71514d5d0c100c0deebb162a91ef9c41cd5db966a8289dc54e973fba194bcb0e"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "c098f52de997512b97eb02f3365a2022a4a0e2f4fcc0154f3b14ae38c2a2e092",
+        "fgss_true.safetensors": "ca6f89290b50e73698f36480431087cb6c495cf19216aee0c923032e07f000f3",
+        "fgss_generated.safetensors": "43f6815f8de118bc6d229c29c9588e1dc603c74ba7bf19a0df2f0b400d502f98"
+      }
+    },
+    "scene2": {
+      "architecture": {
+        "latent_dim": 768,
+        "history_frames": 3,
+        "views": 2,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg_source_checkpoint_sha256": "2765349fed9fa3ccc0a3139b5158a9326dbd8682d7c0df2808951c0cac0b12e2",
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "LIBERO Scene2",
+        "optimizer": "rank",
+        "candidates": 64,
+        "final_segment": 10,
+        "tasks": 150,
+        "groups": 3,
+        "evaluation_seeds": [
+          8501,
+          8502,
+          8503
+        ],
+        "evaluation_torch_seed": 42,
+        "action_seed_base": 20260829,
+        "segment": 10,
+        "terminal_goal_steps": 30
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "151eecb827b573ae81dc21ddd99dbdeb884f3ed1321c8d67b66f6435b0415f93"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "2fbfd3699d64a19eba58f482afd2d14fb83bcd2403c981f5b4b777b6c4b27de5"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "6796e8afdd91d501a1b4546fa63cf2de0d603ba7e1eb6aedda35a91ef4210a42",
+        "fgss_true.safetensors": "db8f81983c0d7ca65e746f890eb600bc75976ffdd6c68c04e72c17320a8bb1f7",
+        "fgss_generated.safetensors": "29608dbb4d45566689366a056176202f7a2a5adf8b9710236a14ae9ef69c2821"
+      }
+    },
+    "caddy": {
+      "architecture": {
+        "latent_dim": 768,
+        "history_frames": 3,
+        "views": 2,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "LIBERO Caddy",
+        "optimizer": "rank",
+        "candidates": 64,
+        "final_segment": 10,
+        "tasks": 150,
+        "groups": 3,
+        "evaluation_torch_seed": 42,
+        "action_seed_base": 42,
+        "segment": 10,
+        "terminal_goal_steps": 30
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "cae3da1da37642bb3884fc39f46821c3c3ac775808f597c004b67612696acbfa"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "69e6470f0a18c33d5647a6d553706379236a32f7ff08892cc9f2b82e6fa0ee2d"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "5af3c1a121886998e1f13cc40584e6c3f786fcd3fe5ef9738ed3e75e13397ece",
+        "fgss_true.safetensors": "d258f668685866948206ed8472984ea2467408c2cdef4caf41ada117ee8f8e83",
+        "fgss_generated.safetensors": "0e6b9ae8c3f4fb3e5127b2a1fca96e0e32da3924b63a56a746040245cd586a8f"
+      }
+    },
+    "antmaze": {
+      "architecture": {
+        "latent_dim": 384,
+        "history_frames": 1,
+        "views": 1,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "AntMaze D3",
+        "optimizer": "cem",
+        "candidates": 300,
+        "elites": 30,
+        "search_iterations": 30,
+        "final_segment": 5,
+        "action_budget": 350,
+        "tasks": 50,
+        "evaluation_seeds": [
+          42,
+          43,
+          44
+        ],
+        "generated_epochs": 300,
+        "segment": 10,
+        "terminal_goal_steps": 30
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "f9d505804246e9236fa13e2f49293f355178468580606f40ce220a89ae1699a3"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "3109161d21bc798761f9d2415251aa3000eadfad5fcaf3c41586fc39d7828ec1"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "7d2efb3b593bd37a968b60374feedca1f790bd36e824c9c52a2b70693b3ec8ce",
+        "fgss_true.safetensors": "7b33cebab7d58d2ab897cc504e3c424de3bd971458f0234d41cddc8b557d3584",
+        "fgss_generated.safetensors": "c6310b140fe08d2c4fe219fb721d9dbc4a6610c60548f8805e0d72fc709d4e8d"
+      }
+    },
+    "fourroom": {
+      "architecture": {
+        "latent_dim": 192,
+        "history_frames": 3,
+        "views": 1,
+        "future_nodes": 3,
+        "width": 512,
+        "depth": 6,
+        "heads": 8,
+        "ffn_width": 2048,
+        "euler_steps": 8
+      },
+      "variants": {
+        "true": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_true.safetensors"
+        },
+        "generated": {
+          "fcg": "fcg.safetensors",
+          "fgss": "fgss_generated.safetensors"
+        }
+      },
+      "shared_fcg": true,
+      "attention_padding_mask": false,
+      "main_table_complete_draws": 8,
+      "protocol": {
+        "name": "FourRoom",
+        "optimizer": "cem",
+        "candidates": 300,
+        "search_iterations": 30,
+        "final_segment": 10,
+        "budgets_by_horizon": {
+          "75": 210,
+          "100": 280,
+          "125": 350
+        },
+        "tasks_per_horizon": 50,
+        "evaluation_seeds": [
+          42
+        ],
+        "segment": 10,
+        "terminal_goal_steps": 30,
+        "elites": 30,
+        "action_bounds_required": true,
+        "cost_backend_required": true
+      },
+      "action_priors": {
+        "true": {
+          "file": "action_prior_true.safetensors",
+          "weight_sha256": "88f0e8bbe6629d8bb726040aa2d3139a05b2d230a9da074df86c86159ab4a1ad"
+        },
+        "generated": {
+          "file": "action_prior_generated.safetensors",
+          "weight_sha256": "8e965455e9ba3932cf798a88f1962824c8b243f0b7c402e307cb7d9a76f038cd"
+        }
+      },
+      "component_sha256": {
+        "fcg.safetensors": "4cd3c5566802314869b4ca4d53c2e074f298cf59da0b78c3df3914fe47cbd672",
+        "fgss_true.safetensors": "f418b51da9d886cdae793a538cc071061b283fc818f92fe2fca3c74b4adf4653",
+        "fgss_generated.safetensors": "f5625c45ab3da89fc8faa59665af98b35a55c2d344eab66c77b185d7e8818b75"
+      }
+    }
+  }
+}

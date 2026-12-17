@@ -1,0 +1,62 @@
+# Core FCP training and latent inference dependencies for every environment.
+torch>=2.7
+numpy
+safetensors
+huggingface_hub
+
+# Simulator dependencies are listed below by environment. Install the relevant
+# set in its own Python environment when different MuJoCo versions are needed.
+
+# PushT native runner (see the installation command in README.md).
+# pusht: torch==2.13.0
+# pusht: torchvision==0.28.0
+# pusht: stable-worldmodel==0.1.1
+# pusht: stable-pretraining==0.1.7
+# pusht: gymnasium==1.3.0
+# pusht: pymunk==7.3.0
+# pusht: pygame==2.6.1
+# pusht: hydra-core==1.3.5
+# pusht: transformers==4.57.1
+# pusht: h5py==3.16.0
+# pusht: opencv-python-headless==5.0.0.93
+# pusht: shapely==2.1.2
+# pusht: numpy==2.2.6
+
+# Cube native runner.
+# cube: torch==2.13.0
+# cube: torchvision==0.28.0
+# cube: stable-worldmodel==0.1.1
+# cube: stable-pretraining==0.1.7
+# cube: ogbench==1.2.1
+# cube: mujoco==3.12.0
+# cube: gymnasium==1.3.0
+# cube: numpy==2.2.6
+# cube: h5py==3.16.0
+# cube: hdf5plugin==7.0.0
+# cube: scikit-learn==1.7.2
+# cube: hydra-core==1.3.5
+# cube: transformers==4.57.1
+
+# Scene2 and Caddy native runner. See the Evaluation section on the repository homepage for the two source checkouts.
+# libero: torch==2.13.0
+# libero: torchvision==0.28.0
+# libero: stable-worldmodel==0.1.1
+# libero: stable-pretraining==0.1.7
+# libero: robosuite==1.4.0
+# libero: mujoco==2.3.7
+# libero: gymnasium==1.3.0
+# libero: numpy==2.2.6
+# libero: h5py==3.16.0
+# libero: hdf5plugin==7.0.0
+# libero: hydra-core==1.3.5
+# libero: transformers==5.12.0
+# libero: huggingface-hub==1.33.0
+# libero: bddl==1.0.1
+# libero: easydict==1.10
+# libero: scipy==1.15.3
+# libero: opencv-python-headless==4.13.0.92
+# libero: numba==0.61.2
+
+# AntMaze: H-JEPA environment at 97054ec, MuJoCo 3.14.0, Gymnasium 1.2.3, OGBench 1.2.1, Stable World-Model 0.1.1
+# FourRoom: Gymnasium 1.2.3 and the H-JEPA environment at commit 97054ec
+# Upstream source and checkpoint locations are listed on the repository homepage.
