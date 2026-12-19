@@ -16,8 +16,6 @@ FCP predicts future states in the world model's latent space and uses them to se
 
 The robot arm pushes a T-shaped block toward the outlined target and realigns it after an external disturbance. The video is shown at **3× speed**.
 
-[Watch the real-robot video](media/pusht_real_robot_perturbation.mp4).
-
 ## Full-task PushT
 
 ![Full-task PushT comparison](media/previews/pusht_full.gif)
@@ -39,8 +37,6 @@ Both rollouts share the same start (frame 0) and goal. FCP uses the future frame
 
 ![PushT left and right guidance with the three input frames under each rollout](media/previews/pusht_guided_frame0.gif)
 
-[Context frames and rollout data](media/pusht_guided_frame0.npz)
-
 ## Closed-loop success rates
 
 Selected methods from [Table 1 of the paper](https://arxiv.org/html/2612.18243v1#S3.T1). Success rates (%) use the released FCP checkpoints and their matched priors. Segmented means average the six horizons from 25 to 150 steps. Values after ± are sample standard deviations across evaluation groups.
@@ -53,7 +49,7 @@ Selected methods from [Table 1 of the paper](https://arxiv.org/html/2612.18243v1
 | H-JEPA | 35.00 | 48.22 ± 0.92 | 46.89 ± 2.47 | — | — | 70.00 ± 8.00 | 96.00 | 26.00 | 0.00 |
 | HWM | 34.77 | 52.61 ± 1.13 | 52.39 ± 1.42 | — | — | 36.00 ± 3.46 | **100.00** | 4.00 | 0.00 |
 
-AntMaze and FourRoom use CEM (300 candidates, 30 rounds, 30 elites) initialized by the matched SAGE action priors, with eight complete FCG→FGSS samples. The execution budgets and evaluation seeds are listed in [Reproducibility](REPRODUCIBILITY.md).
+AntMaze and FourRoom use CEM (300 candidates, 30 rounds, 30 elites) initialized by the matched SAGE action priors, with eight complete FCG→FGSS samples.
 
 ## Installation
 
