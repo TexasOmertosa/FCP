@@ -10,6 +10,14 @@
 
 FCP predicts future states in the world model's latent space and uses them to select the next subgoal. The frozen world model scores actions toward that subgoal, and FCP replans as new observations arrive.
 
+## Real-robot PushT
+
+[![Real-robot PushT with an external perturbation](media/previews/pusht_real_robot_perturbation.jpg)](media/pusht_real_robot_perturbation.mp4)
+
+The robot arm pushes a T-shaped block toward the outlined target and realigns it after an external disturbance. The video is shown at **3× speed**.
+
+[Watch the real-robot video](media/pusht_real_robot_perturbation.mp4).
+
 ## Full-task PushT
 
 ![Full-task PushT comparison](media/previews/pusht_full.gif)
