@@ -12,7 +12,7 @@ FCP predicts future states in the world model's latent space and uses them to se
 
 ## Real-robot PushT
 
-[![Real-robot PushT with an external perturbation](media/previews/pusht_real_robot_perturbation.jpg)](media/pusht_real_robot_perturbation.mp4)
+[![Real-robot PushT with an external perturbation](media/previews/pusht_real_robot_perturbation.gif)](media/pusht_real_robot_perturbation.mp4)
 
 The robot arm pushes a T-shaped block toward the outlined target and realigns it after an external disturbance. The video is shown at **3× speed**.
 
@@ -43,7 +43,7 @@ Both rollouts share the same start (frame 0) and goal. FCP uses the future frame
 
 ## Closed-loop success rates
 
-Success rates (%) use the released FCP checkpoints and their matched priors. Segmented means average the six horizons from 25 to 150 steps. Values after ± are sample standard deviations across evaluation groups.
+Selected methods from [Table 1 of the paper](https://arxiv.org/html/2612.18243v1#S3.T1). Success rates (%) use the released FCP checkpoints and their matched priors. Segmented means average the six horizons from 25 to 150 steps. Values after ± are sample standard deviations across evaluation groups.
 
 | Method | PushT full task | PushT segmented mean | Cube segmented mean | LIBERO Scene2 | LIBERO Caddy | AntMaze D3 | FourRoom H75 | FourRoom H100 | FourRoom H125 |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
